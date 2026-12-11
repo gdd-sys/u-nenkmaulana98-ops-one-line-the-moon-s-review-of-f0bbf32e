@@ -10,8 +10,8 @@ no randomness -- the output is a fixed string, byte-identical every run.
 from pathlib import Path
 
 ENTRY = (
-    "Four billion years of pulling your tides, and the species that "
-    "finally looked up invented streetlights, then blamed me for the glare."
+    "I dragged your oceans for four billion years; you answered with "
+    "streetlights, then pointed telescopes at me and blamed me for the glare."
 )
 
 
